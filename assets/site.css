@@ -292,3 +292,7 @@ main:not(.page) > footer { margin-top: 48px; text-align: center; color: var(--mu
 .tag.tag-soon { color: #0e0f15; background: var(--orange); border-color: var(--orange); }
 .gallery-soon { border-color: rgba(255, 138, 31, .5); }
 .gallery-soon strong { color: var(--text); }
+
+/* Now testing: titles in Play testing, not yet on the store */
+.badge-soon.badge-testing { background: var(--cyan); }
+.tag.tag-testing { color: #0e0f15; background: var(--cyan); border-color: var(--cyan); font-weight: 600; }
