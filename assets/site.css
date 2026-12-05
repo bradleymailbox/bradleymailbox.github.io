@@ -296,3 +296,7 @@ main:not(.page) > footer { margin-top: 48px; text-align: center; color: var(--mu
 /* Now testing: titles in Play testing, not yet on the store */
 .badge-soon.badge-testing { background: var(--cyan); }
 .tag.tag-testing { color: #0e0f15; background: var(--cyan); border-color: var(--cyan); font-weight: 600; }
+
+/* Available now: titles on the Play Store */
+.badge-soon.badge-available { background: #3ddc84; }
+.tag.tag-available { color: #0e0f15; background: #3ddc84; border-color: #3ddc84; font-weight: 600; }
